@@ -28,8 +28,8 @@ Each folder represents a specific task assigned by CodeAlpha:
 
 You can view the live versions of these projects hosted on GitHub Pages:
 
-- 🌐 **Calculator:** [View Live Site](https://salma-shahid.github.io/codealpha_tasks/Calculator/)
-- 🌐 **Portfolio:** [View Live Site](https://salma-shahid.github.io/codealpha_tasks/Portfolio/)
+- 🌐 **Calculator:** [View Live Site](https://github.com/Salma-Shahid/codealpha_tasks/tree/main/CodeAlpha_Calculator)
+- 🌐 **Portfolio:** [View Live Site](https://github.com/Salma-Shahid/codealpha_tasks/tree/main/CodeAlpha_Portfolio)
 
 ---
 
